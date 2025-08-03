@@ -24,7 +24,7 @@ An AI-powered YouTube content analysis and video idea generation platform with b
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
+   git clone git@github.com:adilmoujahid/youtube-idea-agent.git
    cd youtube-idea-agent
    ```
 
