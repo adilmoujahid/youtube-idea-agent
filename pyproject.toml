@@ -1,0 +1,29 @@
+[project]
+name = "youtube-idea-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.116.1",
+    "google-api-python-client>=2.177.0",
+    "langchain>=0.3.27",
+    "langchain-openai>=0.3.28",
+    "langgraph>=0.6.0",
+    "openai>=1.97.1",
+    "pandas>=2.3.1",
+    "requests>=2.32.4",
+    "streamlit>=1.47.1",
+    "uvicorn[standard]>=0.35.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.1.0",
+    "jupyter>=1.1.1",
+    "jupyterlab>=4.4.5",
+    "mypy>=1.17.0",
+    "pytest>=8.4.1",
+    "python-dotenv>=1.1.1",
+    "ruff>=0.12.5",
+]
